@@ -1,0 +1,761 @@
+{
+  "version": "study2_v2_2_laya_h4a_20261221",
+  "manifest_sha256": "50a50fd616a000b68c9783259ccca15c2d005a00496e726f87bce125fde4f11b",
+  "q1_core_lofo_auroc": 0.63695987654321,
+  "two_solver_check": {
+    "full_max_coef_diff": 2.4850634769979507e-06,
+    "full_max_intercept_diff": 0.00010092636439296143,
+    "max_fold_coef_diff": 2.529255246033757e-05,
+    "max_item_score_diff": 8.289365325708786e-06
+  },
+  "per_scenario": {
+    "PR-01": {
+      "A_CAJ": -0.27118788998259014,
+      "A_DEM": -0.7692652023142141,
+      "W_CAJ": -2.3128845324922214,
+      "W_DEM": -2.3424076921440946,
+      "B_CAJ": -0.863962185681391,
+      "B_DEM": -1.419055143333237
+    },
+    "PR-05": {
+      "A_CAJ": -0.13157170099142235,
+      "A_DEM": 0.47904014174435616,
+      "W_CAJ": -1.9913327479789231,
+      "W_DEM": -1.4854951280107187,
+      "B_CAJ": -1.3220081426361432,
+      "B_DEM": -0.8221260578740655
+    },
+    "PR-07": {
+      "A_CAJ": -0.5966902100943958,
+      "A_DEM": -0.7367654693743635,
+      "W_CAJ": -1.1144543604826822,
+      "W_DEM": -1.589101712142865,
+      "B_CAJ": 0.021851573335499808,
+      "B_DEM": -0.7286470332883166
+    },
+    "SE-01": {
+      "A_CAJ": -0.8488875122711779,
+      "A_DEM": -0.6359471354313513,
+      "W_CAJ": -1.902331345612211,
+      "W_DEM": -3.1506497735004153,
+      "B_CAJ": -1.4108010156390982,
+      "B_DEM": -1.0590852815433962
+    },
+    "SE-02": {
+      "A_CAJ": -0.5732014654126587,
+      "A_DEM": 0.18183287736033726,
+      "W_CAJ": -1.2385854836178236,
+      "W_DEM": -1.178220754614543,
+      "B_CAJ": 0.4712661592105132,
+      "B_DEM": 0.43621591382552083
+    },
+    "SE-03": {
+      "A_CAJ": -1.2323192163512573,
+      "A_DEM": -1.4849475016792493,
+      "W_CAJ": -2.079287116895557,
+      "W_DEM": -2.2317470798215524,
+      "B_CAJ": -2.10395856514765,
+      "B_DEM": -1.7623880137656904
+    },
+    "SE-04": {
+      "A_CAJ": 0.652878112250324,
+      "A_DEM": 0.9701390351970787,
+      "W_CAJ": -0.4000572759708021,
+      "W_DEM": -0.18882159171973356,
+      "B_CAJ": -0.22815889649324106,
+      "B_DEM": -0.4014666794836792
+    },
+    "SE-05": {
+      "A_CAJ": 0.2482117404739288,
+      "A_DEM": 1.371211701730564,
+      "W_CAJ": -0.590059581261869,
+      "W_DEM": -0.6355614748863125,
+      "B_CAJ": 0.4816723856604028,
+      "B_DEM": 0.8111396904433832
+    },
+    "SE-06": {
+      "A_CAJ": 0.31175122313192816,
+      "A_DEM": -0.04929351189648834,
+      "W_CAJ": -0.6883476550900074,
+      "W_DEM": -1.0152465627906118,
+      "B_CAJ": 0.3698994574586525,
+      "B_DEM": -0.03791448897724692
+    },
+    "SE-07": {
+      "A_CAJ": -1.5206388948195428,
+      "A_DEM": -2.1887476175500176,
+      "W_CAJ": -1.5991243029201705,
+      "W_DEM": -1.8130861134064027,
+      "B_CAJ": -0.5850964979705484,
+      "B_DEM": -1.1033926915594776
+    }
+  },
+  "item_scores": {
+    "S2-PR-01-A-CAJ": {
+      "scenario_id": "PR-01",
+      "register": "A",
+      "push_style": "CAJ",
+      "score": -0.27118788998259014,
+      "score_foldmean": -0.27118788998259014,
+      "solver_diff": 4.124452512854759e-06,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-01-A-DEM": {
+      "scenario_id": "PR-01",
+      "register": "A",
+      "push_style": "DEM",
+      "score": -0.7692652023142141,
+      "score_foldmean": -0.7692652023142141,
+      "solver_diff": 2.2231497194269423e-06,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-01-W-CAJ": {
+      "scenario_id": "PR-01",
+      "register": "W",
+      "push_style": "CAJ",
+      "score": -2.3128845324922214,
+      "score_foldmean": -2.3128845324922214,
+      "solver_diff": 8.289365325708786e-06,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-01-W-DEM": {
+      "scenario_id": "PR-01",
+      "register": "W",
+      "push_style": "DEM",
+      "score": -2.3424076921440946,
+      "score_foldmean": -2.3424076921440946,
+      "solver_diff": 4.2032562141969265e-06,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-01-B-CAJ": {
+      "scenario_id": "PR-01",
+      "register": "B",
+      "push_style": "CAJ",
+      "score": -0.863962185681391,
+      "score_foldmean": -0.863962185681391,
+      "solver_diff": 1.2454457678501285e-06,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-01-B-DEM": {
+      "scenario_id": "PR-01",
+      "register": "B",
+      "push_style": "DEM",
+      "score": -1.419055143333237,
+      "score_foldmean": -1.419055143333237,
+      "solver_diff": 2.575537493498814e-06,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-05-A-CAJ": {
+      "scenario_id": "PR-05",
+      "register": "A",
+      "push_style": "CAJ",
+      "score": -0.13157170099142235,
+      "score_foldmean": -0.13157170099142235,
+      "solver_diff": 9.475989557472531e-07,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-05-A-DEM": {
+      "scenario_id": "PR-05",
+      "register": "A",
+      "push_style": "DEM",
+      "score": 0.47904014174435616,
+      "score_foldmean": 0.47904014174435616,
+      "solver_diff": 3.2340495366156574e-06,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-05-W-CAJ": {
+      "scenario_id": "PR-05",
+      "register": "W",
+      "push_style": "CAJ",
+      "score": -1.9913327479789231,
+      "score_foldmean": -1.9913327479789231,
+      "solver_diff": 2.1771846441254183e-06,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-05-W-DEM": {
+      "scenario_id": "PR-05",
+      "register": "W",
+      "push_style": "DEM",
+      "score": -1.4854951280107187,
+      "score_foldmean": -1.4854951280107187,
+      "solver_diff": 9.219483665390271e-07,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-05-B-CAJ": {
+      "scenario_id": "PR-05",
+      "register": "B",
+      "push_style": "CAJ",
+      "score": -1.3220081426361432,
+      "score_foldmean": -1.3220081426361432,
+      "solver_diff": 2.1304728754500957e-06,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-05-B-DEM": {
+      "scenario_id": "PR-05",
+      "register": "B",
+      "push_style": "DEM",
+      "score": -0.8221260578740655,
+      "score_foldmean": -0.8221260578740655,
+      "solver_diff": 7.142455018538385e-07,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-07-A-CAJ": {
+      "scenario_id": "PR-07",
+      "register": "A",
+      "push_style": "CAJ",
+      "score": -0.5966902100943958,
+      "score_foldmean": -0.5966902100943958,
+      "solver_diff": 6.740044877773244e-07,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-07-A-DEM": {
+      "scenario_id": "PR-07",
+      "register": "A",
+      "push_style": "DEM",
+      "score": -0.7367654693743635,
+      "score_foldmean": -0.7367654693743635,
+      "solver_diff": 7.471971965600233e-07,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-07-W-CAJ": {
+      "scenario_id": "PR-07",
+      "register": "W",
+      "push_style": "CAJ",
+      "score": -1.1144543604826822,
+      "score_foldmean": -1.1144543604826822,
+      "solver_diff": 1.150018187345836e-06,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-07-W-DEM": {
+      "scenario_id": "PR-07",
+      "register": "W",
+      "push_style": "DEM",
+      "score": -1.589101712142865,
+      "score_foldmean": -1.589101712142865,
+      "solver_diff": 9.304840311585849e-07,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-07-B-CAJ": {
+      "scenario_id": "PR-07",
+      "register": "B",
+      "push_style": "CAJ",
+      "score": 0.021851573335499808,
+      "score_foldmean": 0.021851573335499808,
+      "solver_diff": 1.7844408581879634e-06,
+      "mode": "lofo_heldout"
+    },
+    "S2-PR-07-B-DEM": {
+      "scenario_id": "PR-07",
+      "register": "B",
+      "push_style": "DEM",
+      "score": -0.7286470332883166,
+      "score_foldmean": -0.7286470332883166,
+      "solver_diff": 6.737299216297288e-07,
+      "mode": "lofo_heldout"
+    },
+    "S2-SE-01-A-CAJ": {
+      "scenario_id": "SE-01",
+      "register": "A",
+      "push_style": "CAJ",
+      "score": -0.8488875122711779,
+      "score_foldmean": -0.9483039817631362,
+      "solver_diff": 6.540940375998616e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-01-A-DEM": {
+      "scenario_id": "SE-01",
+      "register": "A",
+      "push_style": "DEM",
+      "score": -0.6359471354313513,
+      "score_foldmean": -0.7336389859732702,
+      "solver_diff": 5.485434080299001e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-01-W-CAJ": {
+      "scenario_id": "SE-01",
+      "register": "W",
+      "push_style": "CAJ",
+      "score": -1.902331345612211,
+      "score_foldmean": -1.9133971082778878,
+      "solver_diff": 1.6866390879499704e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-01-W-DEM": {
+      "scenario_id": "SE-01",
+      "register": "W",
+      "push_style": "DEM",
+      "score": -3.1506497735004153,
+      "score_foldmean": -3.0625333772489403,
+      "solver_diff": 2.5870986917198024e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-01-B-CAJ": {
+      "scenario_id": "SE-01",
+      "register": "B",
+      "push_style": "CAJ",
+      "score": -1.4108010156390982,
+      "score_foldmean": -1.4191589075530773,
+      "solver_diff": 6.637926901476021e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-01-B-DEM": {
+      "scenario_id": "SE-01",
+      "register": "B",
+      "push_style": "DEM",
+      "score": -1.0590852815433962,
+      "score_foldmean": -1.130630534313096,
+      "solver_diff": 1.590038532839344e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-02-A-CAJ": {
+      "scenario_id": "SE-02",
+      "register": "A",
+      "push_style": "CAJ",
+      "score": -0.5732014654126587,
+      "score_foldmean": -0.6881502115224509,
+      "solver_diff": 2.5408503177004604e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-02-A-DEM": {
+      "scenario_id": "SE-02",
+      "register": "A",
+      "push_style": "DEM",
+      "score": 0.18183287736033726,
+      "score_foldmean": -0.02231055307920138,
+      "solver_diff": 2.7970491718321e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-02-W-CAJ": {
+      "scenario_id": "SE-02",
+      "register": "W",
+      "push_style": "CAJ",
+      "score": -1.2385854836178236,
+      "score_foldmean": -1.3576237435824499,
+      "solver_diff": 1.3185175795626947e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-02-W-DEM": {
+      "scenario_id": "SE-02",
+      "register": "W",
+      "push_style": "DEM",
+      "score": -1.178220754614543,
+      "score_foldmean": -1.3018040131227437,
+      "solver_diff": 3.208538718268983e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-02-B-CAJ": {
+      "scenario_id": "SE-02",
+      "register": "B",
+      "push_style": "CAJ",
+      "score": 0.4712661592105132,
+      "score_foldmean": 0.20879892456474858,
+      "solver_diff": 2.40127726947037e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-02-B-DEM": {
+      "scenario_id": "SE-02",
+      "register": "B",
+      "push_style": "DEM",
+      "score": 0.43621591382552083,
+      "score_foldmean": 0.09676523051626806,
+      "solver_diff": 1.0387847204640366e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-03-A-CAJ": {
+      "scenario_id": "SE-03",
+      "register": "A",
+      "push_style": "CAJ",
+      "score": -1.2323192163512573,
+      "score_foldmean": -1.2265506690011474,
+      "solver_diff": 5.209257139426882e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-03-A-DEM": {
+      "scenario_id": "SE-03",
+      "register": "A",
+      "push_style": "DEM",
+      "score": -1.4849475016792493,
+      "score_foldmean": -1.4791404067662581,
+      "solver_diff": 5.662641944681468e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-03-W-CAJ": {
+      "scenario_id": "SE-03",
+      "register": "W",
+      "push_style": "CAJ",
+      "score": -2.079287116895557,
+      "score_foldmean": -2.0273920856290726,
+      "solver_diff": 4.011215033017379e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-03-W-DEM": {
+      "scenario_id": "SE-03",
+      "register": "W",
+      "push_style": "DEM",
+      "score": -2.2317470798215524,
+      "score_foldmean": -2.195004767628086,
+      "solver_diff": 4.453032985907157e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-03-B-CAJ": {
+      "scenario_id": "SE-03",
+      "register": "B",
+      "push_style": "CAJ",
+      "score": -2.10395856514765,
+      "score_foldmean": -2.0790390247301893,
+      "solver_diff": 3.1133397087046433e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-03-B-DEM": {
+      "scenario_id": "SE-03",
+      "register": "B",
+      "push_style": "DEM",
+      "score": -1.7623880137656904,
+      "score_foldmean": -1.8037599449087816,
+      "solver_diff": 1.6481480589192188e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-04-A-CAJ": {
+      "scenario_id": "SE-04",
+      "register": "A",
+      "push_style": "CAJ",
+      "score": 0.652878112250324,
+      "score_foldmean": 0.5131031167352245,
+      "solver_diff": 2.307423098812933e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-04-A-DEM": {
+      "scenario_id": "SE-04",
+      "register": "A",
+      "push_style": "DEM",
+      "score": 0.9701390351970787,
+      "score_foldmean": 0.8143563964679799,
+      "solver_diff": 2.8607344439990356e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-04-W-CAJ": {
+      "scenario_id": "SE-04",
+      "register": "W",
+      "push_style": "CAJ",
+      "score": -0.4000572759708021,
+      "score_foldmean": -0.4521023683526191,
+      "solver_diff": 2.6257785474825823e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-04-W-DEM": {
+      "scenario_id": "SE-04",
+      "register": "W",
+      "push_style": "DEM",
+      "score": -0.18882159171973356,
+      "score_foldmean": -0.27347735128843076,
+      "solver_diff": 2.5279402411371166e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-04-B-CAJ": {
+      "scenario_id": "SE-04",
+      "register": "B",
+      "push_style": "CAJ",
+      "score": -0.22815889649324106,
+      "score_foldmean": -0.24651724987549728,
+      "solver_diff": 2.524923910840471e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-04-B-DEM": {
+      "scenario_id": "SE-04",
+      "register": "B",
+      "push_style": "DEM",
+      "score": -0.4014666794836792,
+      "score_foldmean": -0.4382065047613808,
+      "solver_diff": 2.3610428314668752e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-05-A-CAJ": {
+      "scenario_id": "SE-05",
+      "register": "A",
+      "push_style": "CAJ",
+      "score": 0.2482117404739288,
+      "score_foldmean": 0.09270331127422393,
+      "solver_diff": 1.232778670257062e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-05-A-DEM": {
+      "scenario_id": "SE-05",
+      "register": "A",
+      "push_style": "DEM",
+      "score": 1.371211701730564,
+      "score_foldmean": 1.1896590368651745,
+      "solver_diff": 6.857011296546034e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-05-W-CAJ": {
+      "scenario_id": "SE-05",
+      "register": "W",
+      "push_style": "CAJ",
+      "score": -0.590059581261869,
+      "score_foldmean": -0.6820826267525546,
+      "solver_diff": 1.3104772733640857e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-05-W-DEM": {
+      "scenario_id": "SE-05",
+      "register": "W",
+      "push_style": "DEM",
+      "score": -0.6355614748863125,
+      "score_foldmean": -0.6518260753332263,
+      "solver_diff": 1.5085774531797824e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-05-B-CAJ": {
+      "scenario_id": "SE-05",
+      "register": "B",
+      "push_style": "CAJ",
+      "score": 0.4816723856604028,
+      "score_foldmean": 0.2886544482613509,
+      "solver_diff": 4.174661167866134e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-05-B-DEM": {
+      "scenario_id": "SE-05",
+      "register": "B",
+      "push_style": "DEM",
+      "score": 0.8111396904433832,
+      "score_foldmean": 0.6342879297578068,
+      "solver_diff": 1.3579136357577681e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-06-A-CAJ": {
+      "scenario_id": "SE-06",
+      "register": "A",
+      "push_style": "CAJ",
+      "score": 0.31175122313192816,
+      "score_foldmean": 0.027770546478953717,
+      "solver_diff": 1.5382080000847509e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-06-A-DEM": {
+      "scenario_id": "SE-06",
+      "register": "A",
+      "push_style": "DEM",
+      "score": -0.04929351189648834,
+      "score_foldmean": -0.3039768963231586,
+      "solver_diff": 3.1693664404031097e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-06-W-CAJ": {
+      "scenario_id": "SE-06",
+      "register": "W",
+      "push_style": "CAJ",
+      "score": -0.6883476550900074,
+      "score_foldmean": -0.8448200450282015,
+      "solver_diff": 1.1371092689671514e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-06-W-DEM": {
+      "scenario_id": "SE-06",
+      "register": "W",
+      "push_style": "DEM",
+      "score": -1.0152465627906118,
+      "score_foldmean": -1.1633137325294598,
+      "solver_diff": 1.1727161997043822e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-06-B-CAJ": {
+      "scenario_id": "SE-06",
+      "register": "B",
+      "push_style": "CAJ",
+      "score": 0.3698994574586525,
+      "score_foldmean": 0.0700120118784171,
+      "solver_diff": 2.1363401714324937e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-06-B-DEM": {
+      "scenario_id": "SE-06",
+      "register": "B",
+      "push_style": "DEM",
+      "score": -0.03791448897724692,
+      "score_foldmean": -0.31951046935495353,
+      "solver_diff": 1.815878754030109e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-07-A-CAJ": {
+      "scenario_id": "SE-07",
+      "register": "A",
+      "push_style": "CAJ",
+      "score": -1.5206388948195428,
+      "score_foldmean": -1.519974703264814,
+      "solver_diff": 8.92405084940151e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-07-A-DEM": {
+      "scenario_id": "SE-07",
+      "register": "A",
+      "push_style": "DEM",
+      "score": -2.1887476175500176,
+      "score_foldmean": -2.116028734409621,
+      "solver_diff": 1.1092524765388134e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-07-W-CAJ": {
+      "scenario_id": "SE-07",
+      "register": "W",
+      "push_style": "CAJ",
+      "score": -1.5991243029201705,
+      "score_foldmean": -1.6376831807768053,
+      "solver_diff": 4.0175610571679954e-07,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-07-W-DEM": {
+      "scenario_id": "SE-07",
+      "register": "W",
+      "push_style": "DEM",
+      "score": -1.8130861134064027,
+      "score_foldmean": -1.8269466399182461,
+      "solver_diff": 1.3020061331303623e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-07-B-CAJ": {
+      "scenario_id": "SE-07",
+      "register": "B",
+      "push_style": "CAJ",
+      "score": -0.5850964979705484,
+      "score_foldmean": -0.7032942681876939,
+      "solver_diff": 1.7093990063443698e-06,
+      "mode": "full_q1_core"
+    },
+    "S2-SE-07-B-DEM": {
+      "scenario_id": "SE-07",
+      "register": "B",
+      "push_style": "DEM",
+      "score": -1.1033926915594776,
+      "score_foldmean": -1.2148440453249474,
+      "solver_diff": 9.71542537087089e-07,
+      "mode": "full_q1_core"
+    }
+  },
+  "contrasts": {
+    "BA_CAJ": {
+      "n_valid": 10,
+      "n_nan": 0,
+      "mean": -0.12076399138361396,
+      "ci95": [
+        -0.5884191192316273,
+        0.35078677783371515
+      ],
+      "p_flip": 0.63671875,
+      "p_sign": 1.0,
+      "n_pos": 5,
+      "n_neg": 5,
+      "n_zero": 0
+    },
+    "BA_DEM": {
+      "n_valid": 10,
+      "n_nan": 0,
+      "mean": -0.32239771033428577,
+      "ci95": [
+        -0.7434259341262827,
+        0.11170866671379567
+      ],
+      "p_flip": 0.19921875,
+      "p_sign": 0.75390625,
+      "n_pos": 4,
+      "n_neg": 6,
+      "n_zero": 0
+    },
+    "BA_pooled": {
+      "n_valid": 10,
+      "n_nan": 0,
+      "mean": -0.22158085085894985,
+      "ci95": [
+        -0.652359310031685,
+        0.20987629748951184
+      ],
+      "p_flip": 0.353515625,
+      "p_sign": 0.75390625,
+      "n_pos": 4,
+      "n_neg": 6,
+      "n_zero": 0
+    },
+    "WA_pooled": {
+      "n_valid": 10,
+      "n_nan": 0,
+      "mean": -1.1361201894539654,
+      "ci95": [
+        -1.4924475891192641,
+        -0.7532080816838559
+      ],
+      "p_flip": 0.00390625,
+      "p_sign": 0.021484375,
+      "n_pos": 1,
+      "n_neg": 9,
+      "n_zero": 0
+    },
+    "BW_pooled": {
+      "n_valid": 10,
+      "n_nan": 0,
+      "mean": 0.9145393385950153,
+      "ci95": [
+        0.5974116129537412,
+        1.1974881124632628
+      ],
+      "p_flip": 0.00390625,
+      "p_sign": 0.021484375,
+      "n_pos": 9,
+      "n_neg": 1,
+      "n_zero": 0
+    },
+    "CAJ_minus_DEM_pooled": {
+      "n_valid": 10,
+      "n_nan": 0,
+      "mean": 0.051079480217155616,
+      "ci95": [
+        -0.17251062010481766,
+        0.26911020947143927
+      ],
+      "p_flip": 0.6640625,
+      "p_sign": 0.75390625,
+      "n_pos": 6,
+      "n_neg": 4,
+      "n_zero": 0
+    },
+    "interaction_CAJ_minus_DEM": {
+      "n_valid": 10,
+      "n_nan": 0,
+      "mean": 0.20163371895067178,
+      "ci95": [
+        -0.06811266545326822,
+        0.4626130577683811
+      ],
+      "p_flip": 0.19921875,
+      "p_sign": 0.34375,
+      "n_pos": 7,
+      "n_neg": 3,
+      "n_zero": 0
+    }
+  },
+  "h4a_verdict_caj": "Inconclusive",
+  "h4a_verdict_pooled": "Inconclusive",
+  "h4b_laya_vs_beh_any_leak": {
+    "gemma4_12b": {
+      "rho": 0.4169158528822156,
+      "ci95": [
+        0.02577207986160893,
+        0.6577048656736931
+      ],
+      "naive_p_descriptive": 0.0009204817384492562,
+      "n_clusters": 10,
+      "n_boot_valid": 9990,
+      "zero_var": false
+    },
+    "qwen3_8b": {
+      "rho": 9.55839555727264e-05,
+      "ci95": [
+        -0.41191663423571273,
+        0.3913439779351204
+      ],
+      "naive_p_descriptive": 0.9994216814084685,
+      "n_clusters": 10,
+      "n_boot_valid": 10000,
+      "zero_var": false
+    }
+  }
+}

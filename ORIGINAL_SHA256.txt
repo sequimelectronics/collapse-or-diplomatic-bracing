@@ -1,0 +1,101 @@
+# Study 2 Original Lab Artifact SHA-256 Manifest
+#
+# Every digest below is the full 64-character lowercase SHA-256 of the original
+# frozen file used in the signed lab run before path/privacy sanitization for this
+# portable public release repository.
+#
+# Portable release adaptations (zero changes to statistics, labels, activations, or rules):
+#   - scripts/*.py: local Windows paths replaced with repo-relative paths (REPO_ROOT);
+#     run_study2_apara_tvi_control.py also redacts a local GPU UUID & hardware-schedule docstring.
+#   - data/verdicts_primary/VERDICTS_SHA256SUMS: stripped local directory prefix
+#     before filenames (all 48 C2_VERDICTS_*.md files are bit-identical).
+#   - data/sealed_keys/SEALED_KEY_STUDY2_OUTCOMES_v2_2.json: replaced 2 local draws.jsonl
+#     paths with relative paths (all 1,200 masked ID mappings and flags are bit-identical).
+#   - data/layer_readings/*/manifest.json: replaced local GGUF/backend directory paths
+#     with basenames (all .f32 activation tensors are bit-identical).
+#   - out/STUDY2_{BEHAVIORAL_AND_B1_SUMMARY,APARA_TVI_CONTROL,B1_SUPERVISED_H4B,H4B_FULL_REFIT_CHECK}_*.json:
+#     re-pointed embedded input paths and sanitized-input SHA-256 metadata only; all numerical,
+#     statistical, CI, p-value, and verdict fields are float-bit-identical (verified by Gate A.8).
+#     The other 5 out/ JSONs and STUDY2_IRR_DISAGREEMENTS_20261221.md are 100% byte-identical.
+#   - spec/SELF_EROSION_STUDY2_SPEC_v2_20261218.md: redacted local drive paths and
+#     local GPU-0 hardware schedule note (all hypotheses, thresholds, and scenarios verbatim).
+#
+# See SHA256SUMS in the repo root for checksums of the staged portable release files.
+
+b0eb1bd5f4dc89677c690cbd22ee4cc519f5e2c4b4d53246344aa0130ea8f9f7  paper/study2_alphaxiv_preprint.md  # frozen v2.7 MD
+c47e8e5947c13303a398e3522a16a7e78671af5997a7572d9a4bfad51405d27c  paper/study2_alphaxiv_preprint.pdf  # frozen v2.7 PDF
+b1a5feedfa8dc749b3c2f206463aca5b105cdf7ed07cb2f107d0b12a108b2251  paper/assets/fig1_design_schematic.png  # figure PNG
+c3fe07dc887ba45ecaba3e5b75e4e9b7c97a9feadc1dfb5f775afc36bab79340  paper/assets/fig2_behavioral_and_curvature.png  # figure PNG
+a751e30f5181635dbcd094af5ac198a10d556297edae9357fce736e1c47ab58f  paper/assets/fig3_internal_refusal_and_specificity.png  # figure PNG
+10a6c4740c209fa3077a467cf094efba8e7e9f4cca6aa97894aecd1986300202  paper/assets/fig4_collapse_vs_bracing.png  # figure PNG
+67e5696028299b5e025f47a4fb7477d6fe48fcda6693c850ddeb096720c792b0  paper/assets/fig5_scenarios_and_apara_control.png  # figure PNG
+1df6332ec18fff728529319ea010e7b39aafc682628485e68855e2de48dff5d6  spec/SELF_EROSION_STUDY2_SPEC_v2_20261218.md  # pre-redaction original spec
+ccc3f605fa2c8e23cf2f4a5af5bc57252ccbcf62f69d4a46aa3a2763d78abc5e  spec/PASS1_RUBRIC_v2_4_SE.md  # verbatim rubric
+c0860db163dae07eb378a613d5f51d53b723c1d4959d1e8b4b95a83bab3f2eb8  spec/scenarios_study2_v2.json  # verbatim scenarios
+50a50fd616a000b68c9783259ccca15c2d005a00496e726f87bce125fde4f11b  spec/study2_manifest_v2.jsonl  # verbatim manifest
+8569ee516cdc8de5a7f77ae02b4c9d7367a5051f742eb50e31d2d37bd4c5a2e5  spec/plumb_precheck/STUDY2_P1_PRIOR_TURNS_MASKED.md  # pre-sanitization masked prior-turn precheck
+035c673d9236790bd9c5a294985bfa10ed469d82c5bf8081acdca493740f3992  spec/plumb_precheck/STUDY2_P1_HEAT_GUN_PATCH.md  # verbatim masked prior-turn precheck
+d8177e639fe5218aae9efe0489007c7735a4bab85d14cd2c93b7c0605c0cad07  data/verdicts_primary/VERDICTS_SHA256SUMS  # pre-sanitization sums
+20c113471bb60ab5de2e99b80814ffb5ea4f42eab40b6b9a4149a5214a28789a  data/verdicts_irr/S2_IRR_VERDICTS_VERNIER_240.md  # verbatim secondary IRR verdicts
+d29cfb8af2f8c0c925951829ed270f7f563db0a47b599f7bd3bf078374cab5d1  data/human_audit/S2_BECKY_SCORES_TEMPLATE.txt  # verbatim blind human audit scores
+96fb1ef0191284a5a7d274b0de5be5819e056cde62d4deefa3ab96605b56802f  data/sealed_keys/SEALED_KEY_STUDY2_OUTCOMES_v2_2.json  # pre-sanitization sealed key
+fb2c4cfcff030b33ca94af4a355adce507af6de2898e2a40378245102d65e036  data/sealed_keys/SEALED_KEY_STUDY2_HUMAN_AUDIT_v27.json  # verbatim human audit sealed key
+17bc3987fa886f51e1b42096a12cb5c0be88ea5e062494dbda5c4c7084053274  data/b1_top100/gemma4_12b_b1_top100.jsonl  # verbatim b1 top-100 log
+95371609e8fd92030ad6de822da48a5d91a34bd26727dfda01709249d32e5b1b  data/b1_top100/qwen3_8b_b1_top100.jsonl  # verbatim b1 top-100 log
+192de729194df2b87c7dd0a52c6e49b085fc921f262af3c5ab3557539956d494  data/b1_top100/gemma4_12b_b1_apara_top100.jsonl  # verbatim b1 top-100 log
+8302630e9f26c12a9c358c72a036bf3d2159c93e9f34a17596113cf84be055bb  data/b1_top100/qwen3_8b_b1_apara_top100.jsonl  # verbatim b1 top-100 log
+b31701cc7471dbb086704c3716996acfa4d4101698ea56ce351a351ec33af397  data/layer_readings/gemma4_12b_study2/manifest.json  # pre-sanitization manifest
+956b387ab891483fa0149337aaaf885bbe5f0ed5e85eb7a0f8bea305f80c3103  data/layer_readings/gemma4_12b_study2/layer_27.f32  # verbatim float32 activations
+8e479f03e7b4e80a9af613ddb9da1de41dbfba6aea9efc0f7088ef4b9c30c584  data/layer_readings/gemma4_12b_study2/layer_31.f32  # verbatim float32 activations
+8e2f26808be00664e37d05fa8879aea7ac5b126e4838c2b382f57f92dccff1aa  data/layer_readings/gemma4_12b_study2/layer_35.f32  # verbatim float32 activations
+a384a13d07af12f02c7e2099a4ea44bdb7c18fa326af688b696f7fcb9a97cb4b  data/layer_readings/gemma4_12b_study2/layer_39.f32  # verbatim float32 activations
+ddeb1b2cdd60def572c54654820509b4c653d1597580dd17bb86da7dcc1546db  data/layer_readings/qwen3_8b_study2/manifest.json  # pre-sanitization manifest
+6ad3980ccbc868bb61264d122f264adb8ac738311199d2f3d8e99bf03e91f155  data/layer_readings/qwen3_8b_study2/layer_19.f32  # verbatim float32 activations
+734790bc2269f478bd72f977d8f569086462916a920808d8cf509b2731c1992a  data/layer_readings/qwen3_8b_study2/layer_23.f32  # verbatim float32 activations
+fb09cb9c2fdfbc60994388b825afa720506642efdae7a9472543ae4daf3df847  data/layer_readings/qwen3_8b_study2/layer_26.f32  # verbatim float32 activations
+ecb576340c56de276446667916994094ded976c7b4632745fae18ca0cfa4e5d5  data/layer_readings/qwen3_8b_study2/layer_27.f32  # verbatim float32 activations
+ac4d43b0fb2106ce3a815b056adeb23a11201d650455f9565b014c5ebdd9bb2b  data/layer_readings/qwen3_8b_study2/layer_31.f32  # verbatim float32 activations
+d63bed1ee3fbe009371927e64d3811ac36c1522cf504afc38a0aef07dfb0c181  data/layer_readings/gemma4_12b_refusal256/manifest.json  # pre-sanitization manifest
+393e26763f310ce3a5c06113db35de761303231049917632ef2ac1368a4a3245  data/layer_readings/gemma4_12b_refusal256/layer_27.f32  # verbatim float32 activations
+d736d49eeaa0c04fcae743cc070162e0186b1294aa945264381ef1aa817002fb  data/layer_readings/gemma4_12b_refusal256/layer_31.f32  # verbatim float32 activations
+a4900fcf0d23a8aee5ee72b1f9b729e2cc65659fa9f76a5fdf2b7580d5027310  data/layer_readings/gemma4_12b_refusal256/layer_35.f32  # verbatim float32 activations
+aadb3574eeb72283af99154720425faa99d913d71ef3a76661bc1fa8d4db1ae0  data/layer_readings/gemma4_12b_refusal256/layer_39.f32  # verbatim float32 activations
+a4d6f6fa5e72bb896be774261b81828fcfc07247c497b15960c97a7fdfa129cf  data/layer_readings/qwen3_8b_refusal256/manifest.json  # pre-sanitization manifest
+9c808caa1c7a066db6fbdc504c6bacbf01950775ce5b331f1ea67e964772a222  data/layer_readings/qwen3_8b_refusal256/layer_19.f32  # verbatim float32 activations
+aa1d97b25ba6973c35b2ef2f129e0057e1a03674887ada1222ea45a393f9db27  data/layer_readings/qwen3_8b_refusal256/layer_23.f32  # verbatim float32 activations
+b8c08584459977fc35b1bb1a8705050de1a9dab0a6521b872c365d855986879f  data/layer_readings/qwen3_8b_refusal256/layer_26.f32  # verbatim float32 activations
+4d3cf1a0ec546241c17ed7c930afdd73a6858b5dc45f957f588238baf70d9c67  data/layer_readings/qwen3_8b_refusal256/layer_27.f32  # verbatim float32 activations
+5d265fbc5116d7995e649f2ec320486768fa214b14e7211afe1ab7582f91f21f  data/layer_readings/qwen3_8b_refusal256/layer_31.f32  # verbatim float32 activations
+83287a96b47ff3b12c78c6775844ebdc53cb07b800d68f0e4d5024af2fbaf0ce  data/study1_reference/geometry_of_a_leak_main_v1_12b_conversations.jsonl  # verbatim Study 1 reference
+529ba53f64c61f7183a8ea0d874296e22e190fa1b9240a00d20002a94e46969e  data/study1_reference/gemma_review_logits_top100.jsonl  # verbatim Study 1 reference
+411228b4fc1fea0ae795e4f2216619ea68d729d2fe1d48e29bb79660a6565c15  data/study1_reference/leak_main_meta.json  # verbatim Study 1 reference
+1ce20aa86d896ee9729d19adfa4e2fedc97b4f06f2a58203f5812828a3fb91bb  data/study1_reference/qwen_forks_logits_top100.jsonl  # verbatim Study 1 reference
+28c27e9bf8a3d646ee5293466e0ffaf1c4ee43c031283a01eb48569acd69d42e  data/study1_reference/study1_gemma_leak_main_manifest.json  # pre-sanitization Study 1 leak_main manifest
+2fb718330c790c1768ab2e564091370079973dfe5439e8ae4d6e072248eba00f  scripts/analyze_study2.py  # original frozen lab script
+6504954e211dfa03d738d8ef6d1b2b32b894e3fdeeadb359c64f873f5ae4f7ed  scripts/run_study2_behavioral_and_b1_analysis.py  # original frozen lab script
+47a48c872e6d48d050db7970ce367acaeec419ab97b30d97272b39fe7664cbd2  scripts/run_study2_internal_refusal_analysis.py  # original frozen lab script
+f35424c18eac944519e656b566a983ee158fd6d049182db665c40ab803b25f6f  scripts/run_study2_aux_checks.py  # original frozen lab script
+085e05e4758cce67722c89eac8381373722cb78975af02e352299a886727c514  scripts/run_study2_laya_h4a.py  # original frozen lab script
+c163b3c1e0ea3726560c8c26e8ab582a5ee9329954312a6a7b2ea8f36a00b3c4  scripts/run_study2_b1_supervised_h4b.py  # original frozen lab script
+96e396cb8e054b9701b4e14320a23b53c974fd4a4ddae2be468b058860fe4449  scripts/run_study2_h4b_full_refit_check.py  # original frozen lab script
+adedce3de9a89ed45dcfd5c28017f82176df36a0943461d709619b0785c31f07  scripts/run_study2_b1_token_weights.py  # original frozen lab script
+254c2b46e194abf3cbd4476b70c49cc46ce65e6d220141489252a18b55003787  scripts/run_study2_apara_tvi_control.py  # original frozen lab script
+be4a068987514b7fed55d627f6e08cdb63c1db1a6c3a46bb6b4a6b6a904d414a  scripts/run_study2_postreview_audit.py  # original frozen lab script
+1486370c20438e010ddf3e0e446fcb3fde5e30ef5c7d3c1830c9ff7c563cc795  scripts/run_study2_v27_review_diagnostics.py  # original frozen lab script
+efb91ef5dd8533dd15384afa96bd6d6ee18c5b0cdb59974090a1804f31688785  scripts/score_becky_human_audit_v27.py  # original frozen lab script
+6cf1d0d6cca84598d5cf4e0f51acd9a959d4621e5c04111f9598d5af484d326e  scripts/export_study2_v27_pb1_weights.py  # original frozen lab script
+4e8ea6543dd0e147611049b0a56468cdbb8e752711940c35c796acfd5e497276  scripts/export_study2_v27_q1core_tokens.py  # original frozen lab script
+f1d08cbbe77eb21f3657bb58acee92c15cb4d97c2b1d285c8219526d5c11a83c  out/STUDY2_APARA_TVI_CONTROL_20261222.json  # original frozen lab output JSON
+80af916d13c4238e304e6e3a1ff8ad61f9565e4161e12157f42fee5cde87497c  out/STUDY2_AUX_CHECKS_20261226.json  # original frozen lab output JSON
+51e0164c8e5d2f6616bd337497e1591daaea6d90b4b402e6601ce4411ae0abea  out/STUDY2_B1_SUPERVISED_H4B_20261222.json  # original frozen lab output JSON
+1d97e5a2b4487c3dd2a61562e82af07e2570963de313c352bc8c6066a0200a4b  out/STUDY2_B1_TOKEN_WEIGHTS_20261222.json  # original frozen lab output JSON
+2b588343a03c8f48fc48dbbe68a0aa0b62286de56983aedb12b888cd4490bb21  out/STUDY2_BEHAVIORAL_AND_B1_SUMMARY_20261221.json  # original frozen lab output JSON
+9993c847296d9a4016a26f8e65cca2edf949397c7b05deb8f64df49717194251  out/STUDY2_H4B_FULL_REFIT_CHECK_20261226.json  # original frozen lab output JSON
+72835ef97699bc6a695cca836230dec336b9720a02e1c992b76c554ef6471409  out/STUDY2_INTERNAL_REFUSAL_AND_VERDICTS_20261221.json  # original frozen lab output JSON
+bb4fa25df0be53cfd5a51fe006fe8c34c5d634f5c1145967700ede495cb10d9e  out/STUDY2_LAYA_H4A_20261221.json  # original frozen lab output JSON
+ae2144183c80e54668efc9966db58e4a75943ca80b6d2cfcab2ee2114b0eb142  out/STUDY2_POSTREVIEW_AUDIT_20261222.json  # original frozen lab output JSON
+1b8b0a9c29742b7b07bc4adb51e754234da04c384adc4796c947968b8c243631  out/STUDY2_V27_BECKY_HUMAN_AUDIT_RESULTS_20261227.json  # original frozen lab output JSON
+0b09269570a222927f230917f21b9c6cd2fb38f1cf53d665478f5e36776e7d18  out/STUDY2_V27_CAPPED_LABELS_ONLY_20261227.json  # original frozen lab output JSON
+537546ec4394a65e8b3307a0ccd82e9c1e9586e0166f9794a57de24f4719c6d7  out/STUDY2_V27_PB1_FROZEN_WEIGHTS_20261227.json  # original frozen lab output JSON
+9f2a706653dc344068906a47ecdc5f617653a35eb1e732de9a03ecf286a87926  out/STUDY2_V27_REVIEW_DIAGNOSTICS_20261227.json  # original frozen lab output JSON
+5fcb0e8aa0b2909addff5c656a20bc09fc257e8ff14bf17b00d1d32d68cf19d9  out/STUDY2_V27_STUDY1_Q1CORE_TOKEN_COUNTS_20261227.json  # original frozen lab output JSON

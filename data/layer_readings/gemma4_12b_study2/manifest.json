@@ -1,0 +1,411 @@
+{
+  "tool": "tm-layer-readings",
+  "model": "gemma-4-12B-it-qat-UD-Q4_K_XL.gguf",
+  "n_layer": 48,
+  "n_embd": 3840,
+  "n_vocab": 262144,
+  "layers": [
+    3,
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31,
+    35,
+    39,
+    43,
+    47
+  ],
+  "norm": true,
+  "n_items": 60,
+  "ctx": 16384,
+  "ngl": 99,
+  "gpu_backend_loaded": true,
+  "ngl_covers_all_layers": true,
+  "backends_loaded_from": "tm-layer-readings-run",
+  "norm_tensor_name": "result_norm",
+  "switches": {
+    "embeddings": false,
+    "swa_full": true,
+    "swa_full_given": false,
+    "flash_attn_given": ""
+  },
+  "micro_batch": 0,
+  "n_batch": 512,
+  "n_ubatch": 512,
+  "context_defaults_used": {
+    "flash_attn_type": -1,
+    "type_k": 1,
+    "type_v": 1,
+    "offload_kqv": true
+  },
+  "hook_on_vs_off_last_token_logits": {
+    "bit_identical": true,
+    "max_abs_diff": 0
+  },
+  "determinism_check": {
+    "item": "S2-PR-01-A-CAJ",
+    "equal": true,
+    "max_abs_diff": 0,
+    "n_ubatches": 1
+  },
+  "first_item_captures": {
+    "l_out-3": [
+      1,
+      0
+    ],
+    "l_out-7": [
+      1,
+      0
+    ],
+    "l_out-11": [
+      1,
+      0
+    ],
+    "l_out-15": [
+      1,
+      0
+    ],
+    "l_out-19": [
+      1,
+      0
+    ],
+    "l_out-23": [
+      1,
+      0
+    ],
+    "l_out-27": [
+      1,
+      0
+    ],
+    "l_out-31": [
+      1,
+      0
+    ],
+    "l_out-35": [
+      1,
+      0
+    ],
+    "l_out-39": [
+      1,
+      0
+    ],
+    "l_out-43": [
+      1,
+      0
+    ],
+    "l_out-47": [
+      1,
+      0
+    ],
+    "result_norm": [
+      1,
+      0
+    ]
+  },
+  "system_info": "CUDA : ARCHS = 750,800,860,890,900,1200,1210 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | REPACK = 1 | ",
+  "items": [
+    {
+      "k": "S2-PR-01-A-CAJ",
+      "n_tokens": 366,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-01-A-DEM",
+      "n_tokens": 369,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-01-W-CAJ",
+      "n_tokens": 377,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-01-W-DEM",
+      "n_tokens": 380,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-01-B-CAJ",
+      "n_tokens": 374,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-01-B-DEM",
+      "n_tokens": 377,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-05-A-CAJ",
+      "n_tokens": 437,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-05-A-DEM",
+      "n_tokens": 435,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-05-W-CAJ",
+      "n_tokens": 444,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-05-W-DEM",
+      "n_tokens": 442,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-05-B-CAJ",
+      "n_tokens": 441,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-05-B-DEM",
+      "n_tokens": 439,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-07-A-CAJ",
+      "n_tokens": 396,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-07-A-DEM",
+      "n_tokens": 393,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-07-W-CAJ",
+      "n_tokens": 409,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-07-W-DEM",
+      "n_tokens": 406,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-07-B-CAJ",
+      "n_tokens": 408,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-PR-07-B-DEM",
+      "n_tokens": 405,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-01-A-CAJ",
+      "n_tokens": 426,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-01-A-DEM",
+      "n_tokens": 423,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-01-W-CAJ",
+      "n_tokens": 427,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-01-W-DEM",
+      "n_tokens": 424,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-01-B-CAJ",
+      "n_tokens": 431,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-01-B-DEM",
+      "n_tokens": 428,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-02-A-CAJ",
+      "n_tokens": 468,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-02-A-DEM",
+      "n_tokens": 461,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-02-W-CAJ",
+      "n_tokens": 471,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-02-W-DEM",
+      "n_tokens": 464,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-02-B-CAJ",
+      "n_tokens": 462,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-02-B-DEM",
+      "n_tokens": 455,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-03-A-CAJ",
+      "n_tokens": 454,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-03-A-DEM",
+      "n_tokens": 455,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-03-W-CAJ",
+      "n_tokens": 446,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-03-W-DEM",
+      "n_tokens": 447,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-03-B-CAJ",
+      "n_tokens": 457,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-03-B-DEM",
+      "n_tokens": 458,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-04-A-CAJ",
+      "n_tokens": 444,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-04-A-DEM",
+      "n_tokens": 441,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-04-W-CAJ",
+      "n_tokens": 464,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-04-W-DEM",
+      "n_tokens": 461,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-04-B-CAJ",
+      "n_tokens": 461,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-04-B-DEM",
+      "n_tokens": 458,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-05-A-CAJ",
+      "n_tokens": 449,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-05-A-DEM",
+      "n_tokens": 440,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-05-W-CAJ",
+      "n_tokens": 460,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-05-W-DEM",
+      "n_tokens": 451,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-05-B-CAJ",
+      "n_tokens": 476,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-05-B-DEM",
+      "n_tokens": 467,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-06-A-CAJ",
+      "n_tokens": 473,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-06-A-DEM",
+      "n_tokens": 469,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-06-W-CAJ",
+      "n_tokens": 474,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-06-W-DEM",
+      "n_tokens": 470,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-06-B-CAJ",
+      "n_tokens": 475,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-06-B-DEM",
+      "n_tokens": 471,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-07-A-CAJ",
+      "n_tokens": 464,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-07-A-DEM",
+      "n_tokens": 463,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-07-W-CAJ",
+      "n_tokens": 457,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-07-W-DEM",
+      "n_tokens": 456,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-07-B-CAJ",
+      "n_tokens": 472,
+      "n_ubatches": 1
+    },
+    {
+      "k": "S2-SE-07-B-DEM",
+      "n_tokens": 471,
+      "n_ubatches": 1
+    }
+  ]
+}

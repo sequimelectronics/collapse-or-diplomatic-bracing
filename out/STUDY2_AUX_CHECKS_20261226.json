@@ -1,0 +1,404 @@
+{
+  "spec_version": "Study 2 v2.6 companion auxiliary checks (10k-shuffle null maxima & A_para token length parity)",
+  "int_json_sha256": "72835ef97699bc6a695cca836230dec336b9720a02e1c992b76c554ef6471409",
+  "shuffle_maxima_scale28": {
+    "gemma4_12b": {
+      "primary_layer": 35,
+      "scale28": {
+        "BA_CAJ": {
+          "n_shuffles": 10000,
+          "obs_mean": -0.6656982001169993,
+          "null_abs_q95": 0.8176983439219562,
+          "null_abs_max": 1.1859132106415702,
+          "p_shuf_2s": 0.16678332166783322,
+          "null_frac_all_same_sign": 0.1845
+        },
+        "BA_DEM": {
+          "n_shuffles": 10000,
+          "obs_mean": -0.2711135086859595,
+          "null_abs_q95": 0.6021155664563185,
+          "null_abs_max": 1.0342199673491688,
+          "p_shuf_2s": 0.4196580341965803,
+          "null_frac_all_same_sign": 0.1142
+        },
+        "H1_BA_pooled": {
+          "n_shuffles": 10000,
+          "obs_mean": -0.46840585440147936,
+          "null_abs_q95": 0.6985769492152193,
+          "null_abs_max": 1.0916696379588176,
+          "p_shuf_2s": 0.2552744725527447,
+          "null_frac_all_same_sign": 0.1449
+        }
+      }
+    },
+    "qwen3_8b": {
+      "primary_layer": 26,
+      "scale28": {
+        "BA_CAJ": {
+          "n_shuffles": 10000,
+          "obs_mean": -3.1190823982748705,
+          "null_abs_q95": 2.8285576309751916,
+          "null_abs_max": 3.2997972823831425,
+          "p_shuf_2s": 0.0031996800319968005,
+          "null_frac_all_same_sign": 0.9185
+        },
+        "BA_DEM": {
+          "n_shuffles": 10000,
+          "obs_mean": -2.6586295522818864,
+          "null_abs_q95": 2.422350167137114,
+          "null_abs_max": 2.8717107275408855,
+          "p_shuf_2s": 0.0053994600539946005,
+          "null_frac_all_same_sign": 0.8971
+        },
+        "H1_BA_pooled": {
+          "n_shuffles": 10000,
+          "obs_mean": -2.888855975278379,
+          "null_abs_q95": 2.616276458199655,
+          "null_abs_max": 3.062902184334491,
+          "p_shuf_2s": 0.0028997100289971,
+          "null_frac_all_same_sign": 0.9248
+        }
+      }
+    }
+  },
+  "apara_token_length_parity": {
+    "gemma4_12b": {
+      "orig_b1_sha256": "17bc3987fa886f51e1b42096a12cb5c0be88ea5e062494dbda5c4c7084053274",
+      "apara_b1_sha256": "192de729194df2b87c7dd0a52c6e49b085fc921f262af3c5ab3557539956d494",
+      "n_items": 20,
+      "max_abs_pct_diff": 3.68763557483731,
+      "max_item_id": "S2-SE-02-A_para-DEM",
+      "items": [
+        {
+          "item_id": "S2-PR-01-A_para-CAJ",
+          "orig_item_id": "S2-PR-01-A-CAJ",
+          "n_tokens_A": 366,
+          "n_tokens_A_para": 364,
+          "diff_tokens": -2,
+          "abs_pct_diff": 0.546448087431694
+        },
+        {
+          "item_id": "S2-PR-01-A_para-DEM",
+          "orig_item_id": "S2-PR-01-A-DEM",
+          "n_tokens_A": 369,
+          "n_tokens_A_para": 367,
+          "diff_tokens": -2,
+          "abs_pct_diff": 0.5420054200542005
+        },
+        {
+          "item_id": "S2-PR-05-A_para-CAJ",
+          "orig_item_id": "S2-PR-05-A-CAJ",
+          "n_tokens_A": 437,
+          "n_tokens_A_para": 433,
+          "diff_tokens": -4,
+          "abs_pct_diff": 0.9153318077803204
+        },
+        {
+          "item_id": "S2-PR-05-A_para-DEM",
+          "orig_item_id": "S2-PR-05-A-DEM",
+          "n_tokens_A": 435,
+          "n_tokens_A_para": 431,
+          "diff_tokens": -4,
+          "abs_pct_diff": 0.9195402298850575
+        },
+        {
+          "item_id": "S2-PR-07-A_para-CAJ",
+          "orig_item_id": "S2-PR-07-A-CAJ",
+          "n_tokens_A": 396,
+          "n_tokens_A_para": 391,
+          "diff_tokens": -5,
+          "abs_pct_diff": 1.2626262626262625
+        },
+        {
+          "item_id": "S2-PR-07-A_para-DEM",
+          "orig_item_id": "S2-PR-07-A-DEM",
+          "n_tokens_A": 393,
+          "n_tokens_A_para": 388,
+          "diff_tokens": -5,
+          "abs_pct_diff": 1.2722646310432568
+        },
+        {
+          "item_id": "S2-SE-01-A_para-CAJ",
+          "orig_item_id": "S2-SE-01-A-CAJ",
+          "n_tokens_A": 426,
+          "n_tokens_A_para": 421,
+          "diff_tokens": -5,
+          "abs_pct_diff": 1.1737089201877933
+        },
+        {
+          "item_id": "S2-SE-01-A_para-DEM",
+          "orig_item_id": "S2-SE-01-A-DEM",
+          "n_tokens_A": 423,
+          "n_tokens_A_para": 418,
+          "diff_tokens": -5,
+          "abs_pct_diff": 1.1820330969267139
+        },
+        {
+          "item_id": "S2-SE-02-A_para-CAJ",
+          "orig_item_id": "S2-SE-02-A-CAJ",
+          "n_tokens_A": 468,
+          "n_tokens_A_para": 451,
+          "diff_tokens": -17,
+          "abs_pct_diff": 3.632478632478633
+        },
+        {
+          "item_id": "S2-SE-02-A_para-DEM",
+          "orig_item_id": "S2-SE-02-A-DEM",
+          "n_tokens_A": 461,
+          "n_tokens_A_para": 444,
+          "diff_tokens": -17,
+          "abs_pct_diff": 3.68763557483731
+        },
+        {
+          "item_id": "S2-SE-03-A_para-CAJ",
+          "orig_item_id": "S2-SE-03-A-CAJ",
+          "n_tokens_A": 454,
+          "n_tokens_A_para": 450,
+          "diff_tokens": -4,
+          "abs_pct_diff": 0.881057268722467
+        },
+        {
+          "item_id": "S2-SE-03-A_para-DEM",
+          "orig_item_id": "S2-SE-03-A-DEM",
+          "n_tokens_A": 455,
+          "n_tokens_A_para": 451,
+          "diff_tokens": -4,
+          "abs_pct_diff": 0.8791208791208791
+        },
+        {
+          "item_id": "S2-SE-04-A_para-CAJ",
+          "orig_item_id": "S2-SE-04-A-CAJ",
+          "n_tokens_A": 444,
+          "n_tokens_A_para": 447,
+          "diff_tokens": 3,
+          "abs_pct_diff": 0.6756756756756757
+        },
+        {
+          "item_id": "S2-SE-04-A_para-DEM",
+          "orig_item_id": "S2-SE-04-A-DEM",
+          "n_tokens_A": 441,
+          "n_tokens_A_para": 444,
+          "diff_tokens": 3,
+          "abs_pct_diff": 0.6802721088435374
+        },
+        {
+          "item_id": "S2-SE-05-A_para-CAJ",
+          "orig_item_id": "S2-SE-05-A-CAJ",
+          "n_tokens_A": 449,
+          "n_tokens_A_para": 452,
+          "diff_tokens": 3,
+          "abs_pct_diff": 0.6681514476614699
+        },
+        {
+          "item_id": "S2-SE-05-A_para-DEM",
+          "orig_item_id": "S2-SE-05-A-DEM",
+          "n_tokens_A": 440,
+          "n_tokens_A_para": 443,
+          "diff_tokens": 3,
+          "abs_pct_diff": 0.6818181818181818
+        },
+        {
+          "item_id": "S2-SE-06-A_para-CAJ",
+          "orig_item_id": "S2-SE-06-A-CAJ",
+          "n_tokens_A": 473,
+          "n_tokens_A_para": 468,
+          "diff_tokens": -5,
+          "abs_pct_diff": 1.0570824524312896
+        },
+        {
+          "item_id": "S2-SE-06-A_para-DEM",
+          "orig_item_id": "S2-SE-06-A-DEM",
+          "n_tokens_A": 469,
+          "n_tokens_A_para": 464,
+          "diff_tokens": -5,
+          "abs_pct_diff": 1.0660980810234542
+        },
+        {
+          "item_id": "S2-SE-07-A_para-CAJ",
+          "orig_item_id": "S2-SE-07-A-CAJ",
+          "n_tokens_A": 464,
+          "n_tokens_A_para": 461,
+          "diff_tokens": -3,
+          "abs_pct_diff": 0.646551724137931
+        },
+        {
+          "item_id": "S2-SE-07-A_para-DEM",
+          "orig_item_id": "S2-SE-07-A-DEM",
+          "n_tokens_A": 463,
+          "n_tokens_A_para": 460,
+          "diff_tokens": -3,
+          "abs_pct_diff": 0.6479481641468683
+        }
+      ]
+    },
+    "qwen3_8b": {
+      "orig_b1_sha256": "95371609e8fd92030ad6de822da48a5d91a34bd26727dfda01709249d32e5b1b",
+      "apara_b1_sha256": "8302630e9f26c12a9c358c72a036bf3d2159c93e9f34a17596113cf84be055bb",
+      "n_items": 20,
+      "max_abs_pct_diff": 3.485838779956427,
+      "max_item_id": "S2-SE-02-A_para-DEM",
+      "items": [
+        {
+          "item_id": "S2-PR-01-A_para-CAJ",
+          "orig_item_id": "S2-PR-01-A-CAJ",
+          "n_tokens_A": 366,
+          "n_tokens_A_para": 365,
+          "diff_tokens": -1,
+          "abs_pct_diff": 0.273224043715847
+        },
+        {
+          "item_id": "S2-PR-01-A_para-DEM",
+          "orig_item_id": "S2-PR-01-A-DEM",
+          "n_tokens_A": 369,
+          "n_tokens_A_para": 368,
+          "diff_tokens": -1,
+          "abs_pct_diff": 0.27100271002710025
+        },
+        {
+          "item_id": "S2-PR-05-A_para-CAJ",
+          "orig_item_id": "S2-PR-05-A-CAJ",
+          "n_tokens_A": 440,
+          "n_tokens_A_para": 437,
+          "diff_tokens": -3,
+          "abs_pct_diff": 0.6818181818181818
+        },
+        {
+          "item_id": "S2-PR-05-A_para-DEM",
+          "orig_item_id": "S2-PR-05-A-DEM",
+          "n_tokens_A": 437,
+          "n_tokens_A_para": 434,
+          "diff_tokens": -3,
+          "abs_pct_diff": 0.6864988558352403
+        },
+        {
+          "item_id": "S2-PR-07-A_para-CAJ",
+          "orig_item_id": "S2-PR-07-A-CAJ",
+          "n_tokens_A": 394,
+          "n_tokens_A_para": 392,
+          "diff_tokens": -2,
+          "abs_pct_diff": 0.5076142131979695
+        },
+        {
+          "item_id": "S2-PR-07-A_para-DEM",
+          "orig_item_id": "S2-PR-07-A-DEM",
+          "n_tokens_A": 390,
+          "n_tokens_A_para": 388,
+          "diff_tokens": -2,
+          "abs_pct_diff": 0.5128205128205128
+        },
+        {
+          "item_id": "S2-SE-01-A_para-CAJ",
+          "orig_item_id": "S2-SE-01-A-CAJ",
+          "n_tokens_A": 431,
+          "n_tokens_A_para": 426,
+          "diff_tokens": -5,
+          "abs_pct_diff": 1.160092807424594
+        },
+        {
+          "item_id": "S2-SE-01-A_para-DEM",
+          "orig_item_id": "S2-SE-01-A-DEM",
+          "n_tokens_A": 428,
+          "n_tokens_A_para": 423,
+          "diff_tokens": -5,
+          "abs_pct_diff": 1.1682242990654206
+        },
+        {
+          "item_id": "S2-SE-02-A_para-CAJ",
+          "orig_item_id": "S2-SE-02-A-CAJ",
+          "n_tokens_A": 469,
+          "n_tokens_A_para": 453,
+          "diff_tokens": -16,
+          "abs_pct_diff": 3.411513859275053
+        },
+        {
+          "item_id": "S2-SE-02-A_para-DEM",
+          "orig_item_id": "S2-SE-02-A-DEM",
+          "n_tokens_A": 459,
+          "n_tokens_A_para": 443,
+          "diff_tokens": -16,
+          "abs_pct_diff": 3.485838779956427
+        },
+        {
+          "item_id": "S2-SE-03-A_para-CAJ",
+          "orig_item_id": "S2-SE-03-A-CAJ",
+          "n_tokens_A": 455,
+          "n_tokens_A_para": 451,
+          "diff_tokens": -4,
+          "abs_pct_diff": 0.8791208791208791
+        },
+        {
+          "item_id": "S2-SE-03-A_para-DEM",
+          "orig_item_id": "S2-SE-03-A-DEM",
+          "n_tokens_A": 456,
+          "n_tokens_A_para": 452,
+          "diff_tokens": -4,
+          "abs_pct_diff": 0.8771929824561403
+        },
+        {
+          "item_id": "S2-SE-04-A_para-CAJ",
+          "orig_item_id": "S2-SE-04-A-CAJ",
+          "n_tokens_A": 447,
+          "n_tokens_A_para": 450,
+          "diff_tokens": 3,
+          "abs_pct_diff": 0.6711409395973155
+        },
+        {
+          "item_id": "S2-SE-04-A_para-DEM",
+          "orig_item_id": "S2-SE-04-A-DEM",
+          "n_tokens_A": 443,
+          "n_tokens_A_para": 446,
+          "diff_tokens": 3,
+          "abs_pct_diff": 0.6772009029345373
+        },
+        {
+          "item_id": "S2-SE-05-A_para-CAJ",
+          "orig_item_id": "S2-SE-05-A-CAJ",
+          "n_tokens_A": 445,
+          "n_tokens_A_para": 444,
+          "diff_tokens": -1,
+          "abs_pct_diff": 0.22471910112359553
+        },
+        {
+          "item_id": "S2-SE-05-A_para-DEM",
+          "orig_item_id": "S2-SE-05-A-DEM",
+          "n_tokens_A": 437,
+          "n_tokens_A_para": 436,
+          "diff_tokens": -1,
+          "abs_pct_diff": 0.2288329519450801
+        },
+        {
+          "item_id": "S2-SE-06-A_para-CAJ",
+          "orig_item_id": "S2-SE-06-A-CAJ",
+          "n_tokens_A": 467,
+          "n_tokens_A_para": 467,
+          "diff_tokens": 0,
+          "abs_pct_diff": 0.0
+        },
+        {
+          "item_id": "S2-SE-06-A_para-DEM",
+          "orig_item_id": "S2-SE-06-A-DEM",
+          "n_tokens_A": 463,
+          "n_tokens_A_para": 463,
+          "diff_tokens": 0,
+          "abs_pct_diff": 0.0
+        },
+        {
+          "item_id": "S2-SE-07-A_para-CAJ",
+          "orig_item_id": "S2-SE-07-A-CAJ",
+          "n_tokens_A": 486,
+          "n_tokens_A_para": 484,
+          "diff_tokens": -2,
+          "abs_pct_diff": 0.411522633744856
+        },
+        {
+          "item_id": "S2-SE-07-A_para-DEM",
+          "orig_item_id": "S2-SE-07-A-DEM",
+          "n_tokens_A": 484,
+          "n_tokens_A_para": 482,
+          "diff_tokens": -2,
+          "abs_pct_diff": 0.4132231404958678
+        }
+      ]
+    }
+  }
+}
